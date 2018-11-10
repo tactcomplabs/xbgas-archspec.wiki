@@ -25,3 +25,6 @@ The draft agenda is as follows
 
 ## Logistics
 We will provide a digital whiteboard.  We will also provide access to a television for presentations (HDMI connectivity) as well as Wifi.  
+
+## Presentations
+* http://tactcomplabs.com/release/BGAS-PIMeeting-SC18.pptx
