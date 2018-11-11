@@ -28,3 +28,4 @@ We will provide a digital whiteboard.  We will also provide access to a televisi
 
 ## Presentations
 * http://www.tactcomplabs.com/release/BGAS-PIMeeting-SC18.pptx
+* https://drive.google.com/file/d/1nxYss1sxuBa9z-Z4Tpuf-XimxQrtV2yD/view?usp=sharing
